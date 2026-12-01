@@ -1,0 +1,12 @@
+services:
+  website:
+    build: .
+    ports:
+      - "127.0.0.1:8080:80"
+    environment:
+      AMEETIS_SECURE_COOKIES: "${AMEETIS_SECURE_COOKIES:-0}"
+      AMEETIS_ADMIN_PASSWORD_HASH: "${AMEETIS_ADMIN_PASSWORD_HASH:-}"
+    volumes:
+      - ameetis-data:/var/www/var
+volumes:
+  ameetis-data:

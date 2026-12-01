@@ -1,0 +1,1 @@
+{"name":"ameetis-corporate","version":"1.0.0","private":true,"description":"Persian corporate website for Ameetis","scripts":{"build":"node build.cjs","check":"node --check dist/app.js"}}
